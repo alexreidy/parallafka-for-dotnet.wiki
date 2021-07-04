@@ -5,4 +5,4 @@
 * [ ] Integration tests against real Kafka. Hopefully we can use the same test code and sub in real Kafka instead of mock.
 * [ ] Error handling.
 * [ ] Refactor / cleanup.
-* [ ] Adaptive mode: Optimize throughput by auto-tuning thread count
+* [ ] Throughput optimizer mode: adaptive thread count
