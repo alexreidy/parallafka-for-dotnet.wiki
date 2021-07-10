@@ -4,7 +4,7 @@
   * [x] Implement and write tests.
 * [ ] Tests including integration tests against real Kafka. Hopefully we can use the same test code and sub in real Kafka instead of mock.
   * [x] Base test class with abstract consumer and producer providers for dealing with a topic.
-  * [ ] Tests for same-key order guarantee and basic "assert it consumes everything."
+  * [x] Tests for same-key order guarantee and basic "assert it consumes everything."
   * [ ] Tests for code contracts: e.g. consumer poll cancellation token and EOF.
   * [ ] Tests for PauseConsumptionWhenUncommittedRecordCountExceeds.
   * [ ] Tests for error handling / recovery.
