@@ -8,7 +8,7 @@
   * [ ] Tests for code contracts: e.g. consumer poll cancellation token and EOF.
   * [ ] Tests for PauseConsumptionWhenUncommittedRecordCountExceeds.
   * [ ] Tests for error handling / recovery.
-* [ ] Implement and test PauseConsumptionWhenUncommittedRecordCountExceeds.
+* [ ] Implement and test PauseConsumptionWhenUncommittedRecordCountExceeds. Or should this be configurable (e.g. just a callback and control methods on IParallafka)?
 * [ ] Error handling, logging.
 * [ ] Documentation.
 * [ ] Publish to NuGet.org
