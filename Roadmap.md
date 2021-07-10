@@ -11,6 +11,7 @@
 * [ ] Implement and test PauseConsumptionWhenUncommittedRecordCountExceeds.
 * [ ] Error handling, logging.
 * [ ] Documentation.
+* [ ] Publish to NuGet.org
 * [ ] Refactor / cleanup.
 * [ ] Optimize.
 * [ ] Throughput optimizer mode: adaptive thread count
