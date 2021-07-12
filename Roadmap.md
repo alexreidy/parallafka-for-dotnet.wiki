@@ -7,7 +7,7 @@
   * [x] Tests for same-key order guarantee and basic "assert it consumes everything."
   * [ ] Tests for code contracts: e.g. consumer poll cancellation token and EOF.
   * [ ] Tests for PauseConsumptionWhenUncommittedRecordCountExceeds.
-  * [ ] Tests for error handling / recovery.
+  * [ ] Tests for error handling / recovery. Verify all messages still get through.
 * [ ] Implement and test PauseConsumptionWhenUncommittedRecordCountExceeds. Or should this be configurable (e.g. just a callback and control methods on IParallafka)?
 * [ ] Error handling, logging.
 * [ ] Documentation.
